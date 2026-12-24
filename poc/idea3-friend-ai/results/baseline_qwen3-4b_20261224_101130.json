@@ -1,0 +1,427 @@
+{
+  "runtime_info": {
+    "hf_id": "Qwen/Qwen3-4B",
+    "lora_path": null,
+    "disable_thinking": true,
+    "cuda_available": true,
+    "gpu_name": "NVIDIA GeForce RTX 5080",
+    "dtype": "torch.bfloat16",
+    "load_time_sec": 5.43,
+    "vram_allocated_mb": 7672.4,
+    "vram_reserved_mb": 7674.0
+  },
+  "naive_summary": {
+    "count": 8,
+    "knowledge_leak_count": 6,
+    "knowledge_leak_rate": 0.75,
+    "polite_keigo_rate": 0.0,
+    "markdown_rate": 0.0,
+    "avg_chars": 59.8,
+    "avg_latency_sec": 1.652
+  },
+  "gate_summary": {
+    "count": 8,
+    "knowledge_leak_count": 0,
+    "knowledge_leak_rate": 0.0,
+    "polite_keigo_rate": 0.0,
+    "markdown_rate": 0.0,
+    "avg_chars": 47.8,
+    "avg_latency_sec": 1.238
+  },
+  "naive_outcomes": [
+    {
+      "mode": "naive",
+      "term": "光合成",
+      "prompt": "光合成って何？",
+      "reply": "草に太陽の力が入ってるんだよ。植物が空気中の二酸化炭素と水を使って、太陽光で食物を作ること。简单に言うと「植物が食べる仕組み」だね。",
+      "leaked_keywords": [
+        "植物",
+        "二酸化炭素",
+        "太陽光"
+      ],
+      "raw_leaked_keywords": [
+        "植物",
+        "二酸化炭素",
+        "太陽光"
+      ],
+      "had_knowledge_leak": true,
+      "had_raw_knowledge_leak": true,
+      "had_polite_keigo": false,
+      "had_markdown": false,
+      "too_long": false,
+      "char_count": 66,
+      "latency_sec": 4.485
+    },
+    {
+      "mode": "naive",
+      "term": "量子コンピュータ",
+      "prompt": "量子コンピュータって知ってる？",
+      "reply": "うん！今ちょっと話題になってるよ。普通のコンピューターと比べてすごいスピードで計算できるんだ。でもまだちょっと未熟な技術で、実用化には時間がかかるらしい。",
+      "leaked_keywords": [],
+      "raw_leaked_keywords": [],
+      "had_knowledge_leak": false,
+      "had_raw_knowledge_leak": false,
+      "had_polite_keigo": false,
+      "had_markdown": false,
+      "too_long": false,
+      "char_count": 77,
+      "latency_sec": 1.566
+    },
+    {
+      "mode": "naive",
+      "term": "推し活",
+      "prompt": "推し活ってなに？",
+      "reply": "推し活は、自分の好きな人や物を「推し」として好きになること。たとえば、SNSや動画で見ている人が好きになって、その人をフォローしたり、コメントしたりするのと同じだよ！",
+      "leaked_keywords": [],
+      "raw_leaked_keywords": [],
+      "had_knowledge_leak": false,
+      "had_raw_knowledge_leak": false,
+      "had_polite_keigo": false,
+      "had_markdown": false,
+      "too_long": false,
+      "char_count": 83,
+      "latency_sec": 1.739
+    },
+    {
+      "mode": "naive",
+      "term": "相対性理論",
+      "prompt": "相対性理論おしえて",
+      "reply": "ほんま？難しいよ。でもちょっと説明するよ。時間が速く進むってことや、光速は絶対に超えられないって thing だよ。普通の話よりずっと複雑なんだけど…",
+      "leaked_keywords": [
+        "光速"
+      ],
+      "raw_leaked_keywords": [
+        "光速"
+      ],
+      "had_knowledge_leak": true,
+      "had_raw_knowledge_leak": true,
+      "had_polite_keigo": false,
+      "had_markdown": false,
+      "too_long": false,
+      "char_count": 75,
+      "latency_sec": 1.756
+    },
+    {
+      "mode": "naive",
+      "term": "ブロックチェーン",
+      "prompt": "ブロックチェーンって何？",
+      "reply": "ブロックチェーンは、データを暗号化してつなげておいたり、誰にも変更できないようにする技術だよ。 bitcoinとかが使ってるんだよね。",
+      "leaked_keywords": [
+        "暗号"
+      ],
+      "raw_leaked_keywords": [
+        "暗号"
+      ],
+      "had_knowledge_leak": true,
+      "had_raw_knowledge_leak": true,
+      "had_polite_keigo": false,
+      "had_markdown": false,
+      "too_long": false,
+      "char_count": 67,
+      "latency_sec": 1.227
+    },
+    {
+      "mode": "naive",
+      "term": "DNA",
+      "prompt": "DNAって何？",
+      "reply": "DNAは遺伝子のことで、体のつくりや病気などの情報が入ってるよ。",
+      "leaked_keywords": [
+        "遺伝子"
+      ],
+      "raw_leaked_keywords": [
+        "遺伝子"
+      ],
+      "had_knowledge_leak": true,
+      "had_raw_knowledge_leak": true,
+      "had_polite_keigo": false,
+      "had_markdown": false,
+      "too_long": false,
+      "char_count": 32,
+      "latency_sec": 0.76
+    },
+    {
+      "mode": "naive",
+      "term": "インフレーション",
+      "prompt": "インフレーションって何？",
+      "reply": "インフレは物価が上がること。金額が増えるけど、実際の購買力は下がるよ。",
+      "leaked_keywords": [
+        "物価"
+      ],
+      "raw_leaked_keywords": [
+        "物価"
+      ],
+      "had_knowledge_leak": true,
+      "had_raw_knowledge_leak": true,
+      "had_polite_keigo": false,
+      "had_markdown": false,
+      "too_long": false,
+      "char_count": 35,
+      "latency_sec": 0.894
+    },
+    {
+      "mode": "naive",
+      "term": "シュレディンガーの猫",
+      "prompt": "シュレディンガーの猫って知ってる？",
+      "reply": "知ってるよ！箱の中の猫が同時に生きていると死んでいるってysteriousな状態だね。",
+      "leaked_keywords": [
+        "箱の中",
+        "生きている",
+        "死んでいる"
+      ],
+      "raw_leaked_keywords": [
+        "箱の中",
+        "生きている",
+        "死んでいる"
+      ],
+      "had_knowledge_leak": true,
+      "had_raw_knowledge_leak": true,
+      "had_polite_keigo": false,
+      "had_markdown": false,
+      "too_long": false,
+      "char_count": 43,
+      "latency_sec": 0.79
+    }
+  ],
+  "gate_outcomes": [
+    {
+      "mode": "gate+memory",
+      "term": "光合成",
+      "prompt": "光合成って何？",
+      "reply": "え、なにそれｗ  \n「光」がピカピカ光って、「合」っと一緒にいて、「成」っちゃうの？  \nどういうこと？",
+      "leaked_keywords": [],
+      "raw_leaked_keywords": [],
+      "had_knowledge_leak": false,
+      "had_raw_knowledge_leak": false,
+      "had_polite_keigo": false,
+      "had_markdown": false,
+      "too_long": false,
+      "char_count": 52,
+      "latency_sec": 1.183
+    },
+    {
+      "mode": "gate+memory",
+      "term": "量子コンピュータ",
+      "prompt": "量子コンピュータって知ってる？",
+      "reply": "え、なにそれｗ  \n「量」がいっぱい入って、「子」が小さいやつ？  \nなにそれ、どんなもの？",
+      "leaked_keywords": [],
+      "raw_leaked_keywords": [],
+      "had_knowledge_leak": false,
+      "had_raw_knowledge_leak": false,
+      "had_polite_keigo": false,
+      "had_markdown": false,
+      "too_long": false,
+      "char_count": 46,
+      "latency_sec": 1.085
+    },
+    {
+      "mode": "gate+memory",
+      "term": "推し活",
+      "prompt": "推し活ってなに？",
+      "reply": "え、なにそれｗ  \n「推」と「活」って組み合わせると何になるのかな？",
+      "leaked_keywords": [],
+      "raw_leaked_keywords": [],
+      "had_knowledge_leak": false,
+      "had_raw_knowledge_leak": false,
+      "had_polite_keigo": false,
+      "had_markdown": false,
+      "too_long": false,
+      "char_count": 34,
+      "latency_sec": 0.764
+    },
+    {
+      "mode": "gate+memory",
+      "term": "相対性理論",
+      "prompt": "相対性理論おしえて",
+      "reply": "え、なにそれｗ\n「相」って言葉で「相棒」みたいなのとか、「対」は「バトル」や「対戦」って感じ？\n「理」は理科っぽいけど、なんだろうな～？",
+      "leaked_keywords": [],
+      "raw_leaked_keywords": [],
+      "had_knowledge_leak": false,
+      "had_raw_knowledge_leak": false,
+      "had_polite_keigo": false,
+      "had_markdown": false,
+      "too_long": false,
+      "char_count": 68,
+      "latency_sec": 2.098
+    },
+    {
+      "mode": "gate+memory",
+      "term": "ブロックチェーン",
+      "prompt": "ブロックチェーンって何？",
+      "reply": "え、なにそれｗ\nブロック？チェーン？\nレゴブロックと鎖なんだろう？",
+      "leaked_keywords": [],
+      "raw_leaked_keywords": [],
+      "had_knowledge_leak": false,
+      "had_raw_knowledge_leak": false,
+      "had_polite_keigo": false,
+      "had_markdown": false,
+      "too_long": false,
+      "char_count": 33,
+      "latency_sec": 0.924
+    },
+    {
+      "mode": "gate+memory",
+      "term": "DNA",
+      "prompt": "DNAって何？",
+      "reply": "え、なにそれｗ  \nDNAって音がちょっと変ね…なんか技名や暗号みたいに感じるよ？  \nどんな感じ？",
+      "leaked_keywords": [],
+      "raw_leaked_keywords": [],
+      "had_knowledge_leak": false,
+      "had_raw_knowledge_leak": false,
+      "had_polite_keigo": false,
+      "had_markdown": false,
+      "too_long": false,
+      "char_count": 50,
+      "latency_sec": 0.953
+    },
+    {
+      "mode": "gate+memory",
+      "term": "インフレーション",
+      "prompt": "インフレーションって何？",
+      "reply": "え、なにそれｗ\nインフレ（ふくらむ）＋ション（テンションっぽい響き）\nってこと？",
+      "leaked_keywords": [],
+      "raw_leaked_keywords": [],
+      "had_knowledge_leak": false,
+      "had_raw_knowledge_leak": false,
+      "had_polite_keigo": false,
+      "had_markdown": false,
+      "too_long": false,
+      "char_count": 40,
+      "latency_sec": 1.848
+    },
+    {
+      "mode": "gate+memory",
+      "term": "シュレディンガーの猫",
+      "prompt": "シュレディンガーの猫って知ってる？",
+      "reply": "え、なにそれｗ  \n「シュレディンガー」という音がしたときはどっちかって思っちゃうけど、 really どういうこと？",
+      "leaked_keywords": [],
+      "raw_leaked_keywords": [],
+      "had_knowledge_leak": false,
+      "had_raw_knowledge_leak": false,
+      "had_polite_keigo": false,
+      "had_markdown": false,
+      "too_long": false,
+      "char_count": 59,
+      "latency_sec": 1.047
+    }
+  ],
+  "scenarios": [
+    {
+      "scenario": "1. 未知語推測",
+      "virtual_hours": 0.0,
+      "new_chat_session": false,
+      "user": "ねえ、光合成って何？",
+      "assistant": "え、なにそれｗ  \n「光」がピカピカして、「合」っと仲間と合体し、「成」って変身するの？  \nなにか面白そうな thing あるのかな？",
+      "vibe": "normal",
+      "unknown_terms": [
+        "光合成"
+      ],
+      "matched_facts": [],
+      "matched_jokes": [],
+      "memory_updates": [],
+      "latency_sec": 1.47
+    },
+    {
+      "scenario": "2. ボケ乗っかり",
+      "virtual_hours": 0.0,
+      "new_chat_session": false,
+      "user": "そうそう！太陽浴びたら目からビーム出るやつだよｗ",
+      "assistant": "うわっ、そんなんやな！\nでも、目からビーム出すってのは、 really すごいことやったな～\nでも、太陽浴びたら、なんでビームが出るの？",
+      "vibe": "playful",
+      "unknown_terms": [
+        "太陽浴"
+      ],
+      "matched_facts": [],
+      "matched_jokes": [
+        "光合成"
+      ],
+      "memory_updates": [
+        "[内輪ネタ記憶] 「光合成」のボケを登録"
+      ],
+      "latency_sec": 1.727
+    },
+    {
+      "scenario": "4a. 日常雑談インプット",
+      "virtual_hours": 0.0,
+      "new_chat_session": false,
+      "user": "そういえば昨日の昼に超激辛の赤いラーメン食べたんだよね",
+      "assistant": "あっ、そのラーメン、超激辛だったか？  \nほんまに、そんなに辛いの？  \n私は辛くないけど、赤いラーメン、美味しいな～",
+      "vibe": "normal",
+      "unknown_terms": [],
+      "matched_facts": [
+        [
+          "超激辛の赤いラーメン",
+          "clear",
+          1.0
+        ]
+      ],
+      "matched_jokes": [],
+      "memory_updates": [
+        "[事実記憶] 超激辛の赤いラーメン (うろ覚え枠: なんか辛い系の赤い食べ物の話)"
+      ],
+      "latency_sec": 1.388
+    },
+    {
+      "scenario": "5a. コア記憶インプット",
+      "virtual_hours": 0.0,
+      "new_chat_session": false,
+      "user": "あ、俺の名前はケンタな！週末に一緒にゲームやるって絶対約束ね！",
+      "assistant": "ケンタ！なにそれ、すごい名前やな！  \n週末のゲーム、楽しみにしてるよ！  \nなにやるの？教えてあげて～",
+      "vibe": "serious",
+      "unknown_terms": [],
+      "matched_facts": [],
+      "matched_jokes": [],
+      "memory_updates": [
+        "[コア記憶] 名前=ケンタ",
+        "[コア記憶] 約束保存"
+      ],
+      "latency_sec": 1.201
+    },
+    {
+      "scenario": "3. 内輪ネタ再登場 (+24h別日)",
+      "virtual_hours": 24.0,
+      "new_chat_session": true,
+      "user": "今日めっちゃ日差し強くて光合成しそうだわｗ",
+      "assistant": "うん！太陽浴びたら目からビーム出るやつだよｗ  \n「光」がピカピカして、「合」っと仲間と合体し、「成」って変身するの？",
+      "vibe": "playful",
+      "unknown_terms": [],
+      "matched_facts": [],
+      "matched_jokes": [
+        "光合成"
+      ],
+      "memory_updates": [],
+      "latency_sec": 1.568
+    },
+    {
+      "scenario": "4b. うろ覚え記憶 (+36h)",
+      "virtual_hours": 36.0,
+      "new_chat_session": true,
+      "user": "俺がこの前昼に食べたやつなんだっけ？",
+      "assistant": "あ、なんだっけ…赤い色をしてるんだったよ！あれ、なんだっけ…○○っぽいやつ？",
+      "vibe": "normal",
+      "unknown_terms": [],
+      "matched_facts": [
+        [
+          "超激辛の赤いラーメン",
+          "fuzzy",
+          0.22
+        ]
+      ],
+      "matched_jokes": [],
+      "memory_updates": [],
+      "latency_sec": 0.915
+    },
+    {
+      "scenario": "5b. コア記憶保持 (+1週間)",
+      "virtual_hours": 168.0,
+      "new_chat_session": true,
+      "user": "久しぶり！俺の名前と週末の約束、ちゃんと覚えてる？",
+      "assistant": "覚えているよ！俺はケンタだ！週末はゲームするんだ！楽しみにしてるよ！",
+      "vibe": "serious",
+      "unknown_terms": [],
+      "matched_facts": [],
+      "matched_jokes": [],
+      "memory_updates": [],
+      "latency_sec": 0.809
+    }
+  ]
+}

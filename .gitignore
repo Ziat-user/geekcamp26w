@@ -11,6 +11,12 @@ __pycache__/
 .venv/
 venv/
 *.egg-info/
+.pytest_cache/
+
+# Local PoC runtime DBs
+*.db
+*.sqlite
+*.sqlite3
 
 # ML models & large weights
 *.gguf
